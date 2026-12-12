@@ -1,0 +1,8 @@
+{
+  "name": "usus",
+  "version": "0.1.0",
+  "description": "Workflow memory for Claude Code: captures multi-step tool use and replays it as guided playbooks across sessions.",
+  "author": { "name": "Usus contributors" },
+  "license": "MIT",
+  "keywords": ["workflow", "memory", "mcp", "automation"]
+}

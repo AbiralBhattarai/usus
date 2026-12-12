@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "usus": {
+      "command": "usus",
+      "args": ["serve"]
+    }
+  }
+}

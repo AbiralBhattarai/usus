@@ -1,0 +1,14 @@
+{
+  "name": "usus",
+  "description": "Workflow memory for Claude Code.",
+  "owner": {
+    "name": "Usus contributors"
+  },
+  "plugins": [
+    {
+      "name": "usus",
+      "source": "./plugin",
+      "description": "Workflow memory for Claude Code: remember multi-step tasks and redo them without rediscovering every step."
+    }
+  ]
+}

@@ -1,0 +1,21 @@
+{
+  "description": "usus: capture tool calls, offer to save repeatable tasks, list saved workflows at session start",
+  "hooks": {
+    "PostToolUse": [
+      {
+        "matcher": "*",
+        "hooks": [{ "type": "command", "command": "usus hook capture", "timeout": 10 }]
+      }
+    ],
+    "Stop": [
+      {
+        "hooks": [{ "type": "command", "command": "usus hook stop", "timeout": 10 }]
+      }
+    ],
+    "SessionStart": [
+      {
+        "hooks": [{ "type": "command", "command": "usus hook session-start", "timeout": 30 }]
+      }
+    ]
+  }
+}
