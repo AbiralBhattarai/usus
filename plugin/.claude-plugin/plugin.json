@@ -2,7 +2,17 @@
   "name": "usus",
   "version": "0.1.0",
   "description": "Workflow memory for Claude Code: captures multi-step tool use and replays it as guided playbooks across sessions.",
-  "author": { "name": "Usus contributors" },
+  "author": {
+    "name": "Abiral Bhattarai",
+    "url": "https://github.com/AbiralBhattarai"
+  },
   "license": "MIT",
-  "keywords": ["workflow", "memory", "mcp", "automation"]
+  "keywords": [
+    "workflow",
+    "memory",
+    "mcp",
+    "automation"
+  ],
+  "homepage": "https://github.com/AbiralBhattarai/usus",
+  "repository": "https://github.com/AbiralBhattarai/usus"
 }

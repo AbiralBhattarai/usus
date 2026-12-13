@@ -2,7 +2,7 @@
   "name": "usus",
   "description": "Workflow memory for Claude Code.",
   "owner": {
-    "name": "Usus contributors"
+    "name": "Abiral Bhattarai"
   },
   "plugins": [
     {

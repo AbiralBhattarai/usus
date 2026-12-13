@@ -54,7 +54,7 @@ Requires Python 3.11+ and [uv](https://docs.astral.sh/uv/) (or pipx).
 uv tool install usus
 
 # 2. Add the plugin in Claude Code
-/plugin marketplace add <github-user>/usus
+/plugin marketplace add AbiralBhattarai/usus
 /plugin install usus@usus
 ```
 
@@ -114,7 +114,7 @@ Data lives in `~/.usus`, or wherever `USUS_HOME` points. Optional `~/.usus/confi
 ## Development
 
 ```bash
-git clone https://github.com/<github-user>/usus && cd usus
+git clone https://github.com/AbiralBhattarai/usus && cd usus
 uv sync
 uv run pytest
 uv run ruff check .

@@ -10,7 +10,7 @@ readme = "README.md"
 requires-python = ">=3.11"
 license = "MIT"
 license-files = ["LICENSE"]
-authors = [{ name = "Usus contributors" }]
+authors = [{ name = "Abiral Bhattarai" }]
 keywords = ["mcp", "claude", "claude-code", "agents", "workflow", "memory", "automation"]
 classifiers = [
     "Development Status :: 3 - Alpha",
@@ -36,11 +36,11 @@ dependencies = [
 [project.scripts]
 usus = "usus.cli:main"
 
-# Add once the GitHub repo exists:
-# [project.urls]
-# Homepage = "https://github.com/<you>/usus"
-# Repository = "https://github.com/<you>/usus"
-# Issues = "https://github.com/<you>/usus/issues"
+[project.urls]
+Homepage = "https://github.com/AbiralBhattarai/usus"
+Repository = "https://github.com/AbiralBhattarai/usus"
+Issues = "https://github.com/AbiralBhattarai/usus/issues"
+Changelog = "https://github.com/AbiralBhattarai/usus/blob/main/CHANGELOG.md"
 
 [dependency-groups]
 dev = ["pytest>=8", "ruff>=0.6"]
