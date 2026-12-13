@@ -124,6 +124,12 @@ uv tool install -e .
 claude --plugin-dir ./plugin
 ```
 
+## Releasing
+
+1. Bump `version` in `pyproject.toml` and `plugin/.claude-plugin/plugin.json`, and update `CHANGELOG.md`.
+2. Commit and push to `main`.
+3. `git tag vX.Y.Z && git push origin vX.Y.Z`. The [Publish workflow](.github/workflows/publish.yml) tests, builds and publishes to PyPI through trusted publishing. It fails if the tag doesn't match the version.
+
 ## License
 
 MIT

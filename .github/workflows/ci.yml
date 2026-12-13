@@ -34,14 +34,4 @@ jobs:
           name: dist
           path: dist/
 
-# To publish on a GitHub release with PyPI trusted publishing, add:
-#  publish:
-#    needs: [test, build]
-#    if: github.event_name == 'release'
-#    runs-on: ubuntu-latest
-#    environment: pypi
-#    permissions: { id-token: write }
-#    steps:
-#      - uses: actions/download-artifact@v4
-#        with: { name: dist, path: dist/ }
-#      - uses: pypa/gh-action-pypi-publish@release/v1
+# Publishing to PyPI lives in publish.yml (runs on v* tags).
